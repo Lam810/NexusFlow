@@ -22,7 +22,7 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.2",
     "mammoth": "^1.11.0",
-    "multer": "^2.3.0",
+    "multer": "^2.5.0",
     "node-fetch": "^3.3.2",
     "pdf-parse": "^2.4.5"
   },
@@ -33,13 +33,15 @@
     "@xmldom/xmldom": "0.8.15",
     "jws": "3.2.3",
     "underscore": "1.13.8",
-    "minimatch@3.1.2": {
-      ".": "3.1.5",
-      "brace-expansion": "1.1.18"
+    "exceljs": {
+      "unzipper": "0.12.5"
+    },
+    "archiver-utils": {
+      "glob": "14.0.9"
     },
     "minimatch@5.1.6": {
       ".": "5.1.9",
-      "brace-expansion": "2.1.4"
+      "brace-expansion": "2.1.8"
     },
     "uuid@8.3.2": "11.1.1"
   }
